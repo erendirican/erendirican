@@ -1,4 +1,4 @@
-## My name is eren. I am a freshmen in Bilkent University.
+## My name is eren. I am a freshman in Bilkent University.
 
 <!--
 **erendirican/erendirican** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
